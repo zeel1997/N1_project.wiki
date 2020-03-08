@@ -6,6 +6,5 @@
 
 # * Data Insertion by using Postgres
 
-
-
+![](https://github.com/zeel1997/N1_project/blob/master/Database%20Entry.png)
 # * Project Home Screen
