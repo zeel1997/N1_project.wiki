@@ -8,3 +8,5 @@
 
 ![](https://github.com/zeel1997/N1_project/blob/master/Database%20Entry.png)
 # * Project Home Screen
+
+![](https://github.com/zeel1997/N1_project/blob/master/web%20screen.png)
